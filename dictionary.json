@@ -4,7 +4,31 @@
         "content": [
             {
                 "type": "definition",
-                "text": "suli la ijo te a to li nimi. ante la ona li nasa suli<br>ona li wan taso la ona li ken ala lon poki pi nimi ni ale: en li e pi"
+                "text": "suli la ijo [a] li nimi. ante la ona li nasa suli<br>ona li wan taso la ona li ken ala lon poki pi nimi ni ale: en li e pi"
+            },
+            {
+                "type": "definition",
+                "text": "nimi te a to li ken toki e ni: ijo li mute li suli li wawa ale"
+            },
+            {
+                "type": "example",
+                "text": "pona a<br>telo ni li wawa a e mi<br>mi ken ala a sona e ni"
+            },
+            {
+                "type": "definition",
+                "text": "ona li ken toki e ni kin: sona li sin li nasa"
+            },
+            {
+                "type": "example",
+                "text": "pan a<br>jan [wawa. n kule. sike.] a li anpa e ale"
+            },
+            {
+                "type": "definition",
+                "text": "ona li ken toki e musi kin"
+            },
+            {
+                "type": "example",
+                "text": "a a a"
             }
         ]
     },
@@ -22,7 +46,7 @@
         "content": [
             {
                 "type": "definition",
-                "text": "ala li toki e ante ale a pi ijo toki:"
+                "text": "nimi [ala] li toki e ante ale a pi ijo toki"
             },
             {
                 "type": "example",
