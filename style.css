@@ -52,8 +52,7 @@ header {
 
 .nav li a {
     display: inline-block;
-    text-decoration-style: line;
-    text-underline-offset: 2px;
+    text-decoration: none;
     font-weight: bold;
     font-size: 20px;
     color: black;
@@ -73,7 +72,6 @@ header {
 }
 
 .dict-word {
-    margin: 0px;
     font-size: 40px;
     float: right;
     color: black;
@@ -86,15 +84,15 @@ header {
 }
 
 .dict-definition {
-    line-height: 1.3;
-    font-size: 25px;
     padding-block: 15px;
 }
 
 .dict-example {
-    line-height: 1.3;
-    font-size: 22px;
     border: black dotted;
     padding: 10px;
-    width: 200px;
+}
+
+.dict-definition, .dict-example {
+    line-height: 1.3;
+    font-size: 25px;
 }
