@@ -4,7 +4,11 @@
         "content": [
             {
                 "type": "definition",
-                "text": "󱥣󱤡󱤌󱦐󱤀󱦑󱤧󱥂󱦜󱤆󱤡󱥆󱤧󱤾󱥣<br>󱥆󱤧󱥳󱥨󱤡󱥆󱤧󱤘󱤂󱤬󱥓󱥍󱥂󱥁󱤄󱦝󱤊󱤧󱤉󱥍"
+                "text": "󱥣󱤡󱤌󱦐󱤀󱦑󱤧󱥂󱦜󱥨󱤆󱤡󱥆󱤧󱤾󱥣<br>󱥆󱤧󱥳󱥨󱤡󱥆󱤧󱤘󱤂󱤬󱥓󱥍󱥂󱥁󱤄󱦝󱤊󱤧󱤉󱥍<br>󱥁󱤧󱤘󱤂󱦝"
+            },
+            {
+                "type": "example",
+                "text": "󱤴󱤊󱤀<br>󱥆󱤧󱤀<br>󱤑󱤧󱤘󱤂󱥌󱤉󱤀"
             },
             {
                 "type": "definition",
@@ -20,15 +24,15 @@
             },
             {
                 "type": "example",
-                "text": "󱥋󱤀<br>󱤑󱦐󱥵󱦜󱦆󱤞󱦜󱥜󱦜󱦑󱤀󱤧󱤅󱤉󱤄"
+                "text": "󱥋󱤀<br>󱤑󱦐󱥵󱦜󱦆󱤞󱦜󱥜󱦜󱦑󱤀󱤧󱤅󱤉󱤄<br>󱤀󱤑󱤼󱤀󱤧󱤖"
             },
             {
                 "type": "definition",
-                "text": "󱥆󱤧󱤘󱥬󱤉󱤻󱥹"
+                "text": "󱥆󱤧󱤘󱥬󱤉󱥎󱤻󱥹"
             },
             {
                 "type": "example",
-                "text": "󱤀󱤀󱤀"
+                "text": "󱤀󱤀󱤀󱥀󱥞󱤧󱥣"
             }
         ]
     },
@@ -46,7 +50,7 @@
         "content": [
             {
                 "type": "definition",
-                "text": "󱥂󱦐󱤂󱦑󱤧󱥬󱤉󱤆󱤄󱤀󱥍󱤌󱥬"
+                "text": "󱥂󱦐󱤂󱦑󱤧󱥬󱤉󱤆󱤄󱤀󱥍󱤌󱥁󱤧󱥬󱤉󱥒󱤆󱥍󱤬󱤌"
             },
             {
                 "type": "example",
@@ -54,7 +58,11 @@
             },
             {
                 "type": "definition",
-                "text": "󱤂󱤧󱥬󱤉󱥶󱥹"
+                "text": "󱥂󱦐󱤂󱦑󱤧󱥬󱤉󱥶󱥹"
+            },
+            {
+                "type": "example",
+                "text": "󱤑󱤂󱤧󱤬<br>󱤑󱤧󱤬󱤂"
             }
         ]
     }

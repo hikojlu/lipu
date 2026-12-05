@@ -27,14 +27,12 @@ async function loadDictionary() {
             const lines = item.text.split(/<br\s*\/?>/i);
             lines.forEach((line, lineIndex) => {
                 block.append(document.createTextNode(line));
-                if (lineIndex < lines.length - 1) {
-                    block.append(document.createElement("br"));
-                }
+                block.append(document.createElement("br"));
             });
 
-            block.append(document.createElement("br"));
-
             wrapper.append(block);
+            if (item.type === "example") wrapper.append(document.createElement("br"));
+            
         });
 
         container.append(wrapper);
