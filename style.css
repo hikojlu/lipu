@@ -59,6 +59,10 @@ header {
     transition: 200ms;
 }
 
+.nav li a:hover {
+    text-decoration: underline;
+}
+
 .landing {
     padding-block: 16px;
 }
