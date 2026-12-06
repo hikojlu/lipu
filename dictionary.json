@@ -92,7 +92,7 @@
         "content": [
             {
                 "type": "definition",
-                "text": "󱥂󱦐󱤄󱦑󱤧󱥬󱤉󱤼󱥚󱤉󱤼󱥍󱥣󱤽󱥳󱦜󱤼󱤂󱤧󱥣󱥩󱥂󱦐󱤄󱦑󱦜󱤼󱤆󱤧󱤨󱥩󱥆"
+                "text": "󱥂󱦐󱤄󱦑󱤧󱥬󱤉󱤼󱥚󱤉󱤼󱥍󱥣󱤽󱥳<br>󱤼󱤂󱤧󱥣󱥩󱥂󱦐󱤄󱦑󱦜󱤼󱤆󱤧󱤨󱥩󱥆"
             },
             {
                 "type": "example",
@@ -100,11 +100,24 @@
             },
             {
                 "type": "definition",
-                "text": "󱥂󱦐󱤄󱦑󱤧󱤘󱥬󱤉󱤌󱥳󱥹󱤧󱥬󱤉󱥁󱦝󱤌󱤧󱥳󱤧󱥣"
+                "text": "󱥂󱦐󱤄󱦑󱤧󱤘󱥬󱤉󱤌󱥳󱥹󱤧󱥬󱤉󱥁󱦝󱤌󱤧󱥳󱤀󱤧󱥣"
             },
             {
                 "type": "example",
                 "text": "󱤄󱥍󱥛󱥆󱤧󱤫<br>󱤴󱤶󱤉󱤄󱤚<br>󱤄󱥍󱤟󱥁󱤧󱥬󱥔"
+            }
+        ]
+    },
+    {
+        "word": "anpa",
+        "content": [
+            {
+                "type": "definition",
+                "text": "󱤅󱤧󱥚󱤂󱤧󱥵󱤂"
+            },
+            {
+                "type": "example",
+                "text": "󱥪󱥣󱤧󱥩󱤅󱥧󱤜󱥚󱥏<br>󱥞󱤖󱤅󱤬󱤻󱤀"
             }
         ]
     },
@@ -118,6 +131,40 @@
             {
                 "type": "example",
                 "text": "󱤌󱤂󱤧󱤘󱤈󱦜󱤄󱥄󱥩󱥄󱤆󱥄󱤾<br>󱤆󱥞󱤧󱥔󱦜󱤴󱥳󱤉󱥆󱤉󱥇󱤴<br>󱥞󱥷󱤆󱤉󱤄󱤡󱥄󱤖󱤆󱤉󱥞"
+            }
+        ]
+    },
+    {
+        "word": "anu",
+        "content": [
+            {
+                "type": "definition",
+                "text": "󱥂󱦐󱤇󱦑󱤧󱥬󱤉󱤘󱤼󱦜󱥨󱤘󱥁󱤧󱥂󱦐󱤇󱦑󱤂"
+            },
+            {
+                "type": "example",
+                "text": "󱤚󱤒󱤇󱤚󱤫󱤧󱤘󱦜󱥁󱤧󱥣󱤂󱥩󱥰<br>󱥄󱥶󱤇󱥱<br>󱥢󱤧󱥏󱤇󱥲󱦜󱤴󱥡󱤂<br>󱥆󱤧󱥧󱤰󱦐󱤳󱦜󱥷󱦜󱤖󱦜󱦑󱤇󱤰󱦐󱤔󱦜󱤾󱦜󱥩󱦜󱦑<br>󱥆󱤽󱥳󱤇󱥆󱤽󱥮󱤡󱤑󱤧󱤶󱤉󱥙"
+            },
+            {
+                "type": "definition",
+                "text": "󱥁󱤧󱤘󱤂"
+            },
+            {
+                "type": "example",
+                "text": "󱤇󱥞󱤧󱥔󱥩󱤴<br>󱥄󱥌󱤉󱤇󱥞<br>󱥆󱤧󱤇󱤂󱤉󱤴"
+            }
+        ]
+    },
+    {
+        "word": "awen",
+        "content": [
+            {
+                "type": "definition",
+                "text": "󱤌󱤧󱤈󱤡󱥆󱤧󱥩󱤂󱤧󱤆󱤂󱦜󱤘󱤡󱥆󱤧󱥇󱤂󱤧󱥐󱤂"
+            },
+            {
+                "type": "example",
+                "text": "󱥄󱤈󱦜󱤴󱤖󱤬󱥫󱥒<br>󱤗󱤧󱤈󱤖󱥣<br>󱥤󱤧󱤈󱥗󱤉󱤰<br>󱤈󱤡󱤴󱤘󱤂󱤉󱥁"
             }
         ]
     }
